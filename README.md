@@ -14,7 +14,7 @@ Autora: **Jennifer Herschel Maia** · Professor tutor: André Luis de Oliveira
 |---|---|
 | Painel web (MQTT pelo navegador) | https://jennifer-herschel.github.io/monitor-qualidade-ar-iot/painel/ |
 | Simulação no Wokwi | https://wokwi.com/projects/481884192573757441 |
-| Vídeo de demonstração | _link adicionado após a publicação do vídeo_ |
+| Vídeo de demonstração | https://youtu.be/6LkjtgONPB8 |
 
 ## Como funciona
 
